@@ -1,0 +1,4 @@
+# Bundle patch: insert the epub preview loader row.
+- insert:
+    - id: epub-preview
+      name: dsh-epub-preview
