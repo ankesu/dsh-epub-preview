@@ -1,21 +1,32 @@
 {
   "name": "dsh-epub-preview",
-  "version": "0.1.1",
-  "description": "Read .epub books in the DSH document preview: a self-contained EPUB parser and reader (chapters, TOC, images, embedded audio).",
+  "version": "0.6.0",
+  "description": "EPUB reading workbench for the DSH document preview: 1/2/3-column pagination, wheel page-turn, TOC, highlights + floating notes, bookmarks, themes, typography, bookshelf from Calibre. · DSH 文档预览里的 EPUB 阅读工作台",
   "license": "MIT",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
-    ".": { "default": "./lib/index.js" },
-    "./client": { "default": "./lib/client.js" },
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
     "./cordis.patch.yml": "./cordis.patch.yml",
     "./package.json": "./package.json"
   },
-  "files": ["lib/index.js", "lib/client.js", "cordis.patch.yml", "README.md", "LICENSE"],
-  "keywords": ["dsh", "dsh-plugin", "epub", "ebook", "reader", "document-preview"],
-  "engines": { "node": ">=18" },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
   "dsh": {
-    "bundle": { "patch": "./cordis.patch.yml" },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
     "client": {
       "inject": [
         "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
